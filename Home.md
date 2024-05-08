@@ -1,1 +1,3 @@
-Welcome to the LixAssistantLimbusCompany wiki!
+# 前言
+欢迎来到Wiki！！！
+不过我也不知道在这放些什么好，总之欢迎啦o(*￣▽￣*)ブ
